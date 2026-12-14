@@ -1,0 +1,6 @@
+{
+  "name": "Slingcrest",
+  "description": "Realistic hand-gesture physics slingshot siege game controlled via live webcam pinch tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.text-stroke-warm {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 4px #2c1810;
+  text-shadow: 0 3px 0 rgba(28, 15, 8, 0.72);
+}
+
+.text-stroke-sm {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2.5px #2c1810;
+  text-shadow: 0 2px 0 rgba(28, 15, 8, 0.55);
+}
+
+.timber-panel {
+  background: linear-gradient(180deg, #4b2e1b 0%, #362013 100%);
+  border: 2px solid #8c5a33;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 226, 184, 0.22),
+    inset 0 -3px 0 rgba(20, 10, 4, 0.55),
+    0 8px 20px rgba(18, 10, 5, 0.45);
+}
+
+.parchment-card {
+  background: linear-gradient(180deg, #fcf4e3 0%, #f1e1c0 100%);
+  border: 3px solid #6b4123;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.75),
+    inset 0 -4px 0 rgba(139, 90, 43, 0.28),
+    0 18px 40px rgba(15, 10, 6, 0.55);
+}
+
+.btn-primary-game {
+  background: linear-gradient(180deg, #df4827 0%, #b52d15 100%);
+  border: 2px solid #591408;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 188, 155, 0.48),
+    inset 0 -4px 0 rgba(89, 20, 8, 0.55),
+    0 6px 14px rgba(24, 10, 5, 0.4);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), filter 140ms ease;
+}
+
+.btn-primary-game:hover:not(:disabled) {
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+}
+
+.btn-primary-game:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+.btn-wood-game {
+  background: linear-gradient(180deg, #6d4528 0%, #4e2f1a 100%);
+  border: 2px solid #2c180c;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 224, 180, 0.3),
+    inset 0 -3px 0 rgba(26, 13, 6, 0.55),
+    0 4px 10px rgba(18, 10, 5, 0.35);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), filter 140ms ease;
+}
+
+.btn-wood-game:hover:not(:disabled) {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.btn-wood-game:active:not(:disabled) {
+  transform: translateY(1px);
+}
